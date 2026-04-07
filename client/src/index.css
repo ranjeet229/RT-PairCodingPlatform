@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* y-monaco remote selections — per-client tint via id suffix */
+.yRemoteSelection {
+  opacity: 0.35;
+}
+.yRemoteSelectionHead {
+  border-left: 2px solid rgba(100, 180, 255, 0.9);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
